@@ -1,0 +1,304 @@
+/*
+ * HW07 外部樣式表：css/hw07.css
+ * 作者：李宇恆（D1446608）
+ * 由 HW06_D1446608.html 的 <style> 元素與三處行內 style 移出，選擇器、屬性值與規則順序保持不變。
+ * 路徑說明：這個檔案放在 css 資料夾；CSS 裡的 url() 是從 css 資料夾開始找，
+ *           如果要用 images 資料夾裡的背景圖，要寫 url("../images/檔名")。
+ *           本頁的照片使用外部網址，所以沒有用到 url()。
+ */
+
+/* ===== 元素選擇器：整頁基本文字與背景 ===== */
+/* body：設定整頁字型、字級、行高、文字顏色與米白色背景，並把內容置中、限制最大寬度 */
+body {
+    font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #2f2a24;
+    background-color: #f7f3ec;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* h1：主標題用深咖啡色與較大字級，和其他標題形成層級 */
+h1 {
+    font-size: 2.1em;
+    line-height: 1.3;
+    color: #5a3e22;
+    margin: 0 0 12px;
+}
+
+/* h2：各段落標題，下方加一條細框線區隔標題與內文 */
+h2 {
+    font-size: 1.5em;
+    color: #6b4a2b;
+    margin: 0 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #d8c3a5;
+}
+
+/* h3：小標題用比 h2 小的字級與較淺的顏色 */
+h3 {
+    font-size: 1.2em;
+    color: #8a5a2b;
+    margin: 22px 0 8px;
+}
+
+/* p：段落上下留白，讓文字不會擠在一起 */
+p {
+    margin: 0 0 14px;
+}
+
+/* a：一般連結的文字顏色與底線 */
+a {
+    color: #9a4f12;
+    text-decoration: underline;
+}
+
+/* hr：把預設的分隔線改成淺色細線，並加大上下間距 */
+hr {
+    border: none;
+    border-top: 1px solid #d8c3a5;
+    margin: 28px 0;
+}
+
+/* small：共用的 small 為正常字體、較小字級與灰褐色 */
+small {
+    font-size: 0.85em;
+    color: #6f655a;
+}
+
+/* ===== ID 選擇器：header、main、aside ===== */
+/* #top：頁首（header id="top"）用深色背景與白字，和內文明顯區分 */
+#top {
+    background-color: #5a3e22;
+    color: #fff8ee;
+    padding: 28px 32px;
+    margin: 20px 0 24px;
+    border-radius: 12px;
+}
+
+/* #top h1：頁首裡的主標題改成白色，在深色背景上才看得清楚 */
+#top h1 {
+    color: #fffaf2;
+}
+
+/* #top small：頁首裡的 small 改為淺色，維持可讀性 */
+#top small {
+    color: #e9dcc8;
+}
+
+/* #tips：補充用的 aside，用淺黃背景與左側粗框線標示為補充提醒 */
+#tips {
+    background-color: #fdf3d7;
+    border-left: 6px solid #d9a441;
+    padding: 18px 24px;
+    margin: 24px 0;
+    border-radius: 8px;
+}
+
+/* #tips h2：aside 的標題取消底線，字級略小，表示它是補充資訊 */
+#tips h2 {
+    font-size: 1.25em;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* ===== class 選擇器：目錄、段落卡片、頁尾 ===== */
+/* .toc：目錄（nav class="toc"）用白底與框線包成一個區塊 */
+.toc {
+    background-color: #ffffff;
+    border: 1px solid #d8c3a5;
+    border-radius: 10px;
+    padding: 18px 24px;
+    margin-bottom: 24px;
+}
+
+/* .toc ul：目錄清單取消項目符號，改成橫向排列並允許換行 */
+.toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* .toc a：目錄連結做成圓角按鈕的樣子，取消底線 */
+.toc a {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #c9a87c;
+    border-radius: 20px;
+    background-color: #faf6f0;
+    color: #6b4a2b;
+    text-decoration: none;
+}
+
+/* .toc a:hover：滑鼠移到目錄連結上時，背景變深、文字變白 */
+.toc a:hover {
+    background-color: #8a5a2b;
+    color: #ffffff;
+}
+
+/* .toc a:focus-visible：用鍵盤 Tab 選到連結時，顯示明顯的外框 */
+.toc a:focus-visible {
+    outline: 3px solid #d9a441;
+    outline-offset: 3px;
+    background-color: #8a5a2b;
+    color: #ffffff;
+}
+
+/* .card：每個 section 加上白底、框線與內距，像一張張卡片 */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e3d5c1;
+    border-radius: 10px;
+    padding: 24px 28px;
+    margin: 0 0 8px;
+}
+
+/* .site-footer：頁尾用深色背景與置中文字，和內文區隔 */
+.site-footer {
+    background-color: #3d2c1c;
+    color: #e9dcc8;
+    text-align: center;
+    padding: 20px;
+    margin: 0 0 24px;
+    border-radius: 10px;
+}
+
+/* .site-footer a：頁尾的「回到頂端」連結改為淺金色 */
+.site-footer a {
+    color: #f2cf8a;
+}
+
+/* ===== 表格：用 CSS 取代 HW05 的 border="1" ===== */
+/* table：寬度撐滿，border-collapse 讓相鄰框線合併成一條 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    background-color: #ffffff;
+}
+
+/* caption：表格標題加粗並與表格留距離 */
+caption {
+    font-weight: bold;
+    padding-bottom: 8px;
+    color: #5a3e22;
+}
+
+/* th, td：每一格都有框線與內距 */
+th,
+td {
+    border: 1px solid #c9a87c;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* thead th：表頭用深色背景與白字 */
+thead th {
+    background-color: #8a5a2b;
+    color: #ffffff;
+}
+
+/* tbody th：每列的列標題用淺色背景 */
+tbody th {
+    background-color: #f3e8d8;
+}
+
+/* ===== 圖片與嵌入媒體：不超出內容寬度 ===== */
+/* img：最大寬度 100%，高度自動，照片才會維持原本比例 */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* figure：清除預設左右外距，讓圖片對齊內容 */
+figure {
+    margin: 0;
+}
+
+/* figcaption：圖片說明用較小字級與灰色 */
+figcaption {
+    font-size: 0.9em;
+    color: #6f655a;
+    margin-top: 8px;
+}
+
+/* iframe：影片與地圖的共同設定，寬度不超過內容、取消預設框線 */
+iframe {
+    display: block;
+    max-width: 100%;
+    border: 0;
+    margin: 8px 0 12px;
+}
+
+/* .video-frame：YouTube 影片寬度撐滿，用 aspect-ratio 維持 16:9 比例 */
+.video-frame {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+/* .map-frame：Google 地圖寬度撐滿、固定高度 360px */
+.map-frame {
+    width: 100%;
+    height: 360px;
+}
+
+/* details：可展開區塊加上淺色背景與內距 */
+details {
+    background-color: #faf6f0;
+    border: 1px solid #e3d5c1;
+    border-radius: 8px;
+    padding: 10px 16px;
+}
+
+/* summary：可點擊的摘要文字加粗並顯示手指游標 */
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===== 窄螢幕：寬度 600px 以下時縮小字級與內距 ===== */
+@media (max-width: 600px) {
+    /* body：手機上字級略小、左右留白縮小 */
+    body {
+        font-size: 16px;
+        padding: 0 12px;
+    }
+
+    /* #top 與 .card：手機上內距縮小，內容可用寬度變大 */
+    #top,
+    .card {
+        padding: 18px 16px;
+    }
+
+    /* .map-frame：手機上地圖高度降低 */
+    .map-frame {
+        height: 280px;
+    }
+}
+
+/* ===== 原 HW06 的三處行內樣式，改成 class 後放在這裡 ===== */
+/* .reading-focus：原本 mark 的行內樣式，設定背景、文字顏色與內距 */
+.reading-focus {
+    background-color: #f6df9d;
+    color: #3e351c;
+    padding: 2px 6px;
+}
+
+/* .route-note：原本路線提示段落的行內樣式，加上獨立的左框線 */
+.route-note {
+    border-left: 4px solid #b37d38;
+    padding-left: 14px;
+}
+
+/* .report-disclaimer：原本資料聲明 small 的行內樣式，改為斜體 */
+.report-disclaimer {
+    font-style: italic;
+}
